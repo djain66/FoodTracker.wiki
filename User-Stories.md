@@ -3,4 +3,7 @@ Our User Types for this app includes
 2. AuthenticatedUser
 3. CalorieTracker
 
-As a| I want to| so that I can
+## NewUser stories
+| As a | I want to | so that I can |
+|-|-|-|-|
+| NewUser | create an account with email and password | sign in and use the app |
