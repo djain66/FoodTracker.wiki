@@ -1,4 +1,5 @@
 # FoodTracker App
+FoodTracker is an app that helps people to track their calorie intake and have a healthy lifestyle.
 
 ## Agenda:
 The app would help the users to track their calorie intake and have a balanced diet. Based on the user’s height and weight, it would recommend the number of calories to be consumed and to be burned based on their activity level. There would be QR code scan features, to scan the barcode and get the breakdown of nutrient information of different foods. This would help users to record and track their journey and maintain a healthy lifestyle.
