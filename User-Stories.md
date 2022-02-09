@@ -17,5 +17,5 @@ Our User Types for this app includes
 
 |As a | I want to | so that I can|
 |-|-|-|
-| CalorieTracker    |  know how many calories I can consume         |      lose weight    |
+| CalorieTracker    |  know how many calories I can consume         |     achieve my weight goals   |
 
