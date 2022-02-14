@@ -4,6 +4,6 @@
 * Age:int
 * Gender:string
 * UserWeight:number (float)
-measureUnit: ID:int, abbreviation:string, name:string
+<br>measureUnit: ID:int, abbreviation:string, name:string
 
 
