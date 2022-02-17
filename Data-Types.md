@@ -1,5 +1,5 @@
 ## UserProfile
-* ID: int
+* ID: 
 * UserID:
 * Age: int
 * Gender: string
