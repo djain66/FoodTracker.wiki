@@ -11,24 +11,41 @@
 
 | Tasks | |
 |-|-|
-| Active | Implement flow functions and navigate to next page based on the selection of goal|
-| Completed |<ul><li>Create a Goal page with different goal button (weight loss, maintain weight, weight gain)</li><li> Implement flow function to set the particular goal (One flow function for one goal)</li><li> Highlight or toggle the goal using some style and formula for the button|
+| Active | |
+| Completed |<ul><li>Create a Goal page with different goal button (weight loss, maintain weight, weight gain)</li><li> Implement flow function to set the particular goal (One flow function for one goal)</li><li> Highlight or toggle the goal using some style and formula for the button</li><li> Implement flow functions and navigate to next page based on the selection of goal|
 | Backlog |Create a goal document in the firebase database and store the goal of the user |
 
 
-3. As a CalorieCalculatorUser, I want to know how many calories I can consume, so that I can achieve my weight goals
+3. As a CalorieCalculatorUser, I want to calculate my BMR, based on my activity level
 
 | Tasks | |
 |-|-|
-| Active |<ul><li>Create a UserData page in which user can feed their data (weight, height, age, goal weight, gender)</li><li>Create radio buttons for measure preference ("English/Imperial" and "Metric")</li><li>Implement the flow functions for radio buttons</li><li> Implement flow function to calculate the total calories</li><li> Implement flow function to navigate to next page to display the result by passing a page paramter|
-| Completed | |
+| Active |  |
+| Completed |<ul><li>Create a Activity level page with different activity level button (Sedentary, Lightly active, Moderate active, Very active)</li><li> Implement flow function to set the particlar activity (One flow function for one activity)</li><li> Highlight or toggle the activity using some style and formula for the button</li><li>Implement flow functions and navigate to next page and pass the selection of activity using a page parameter |
+| Backlog | |
+
+
+4. As a CalorieCalculatorUser, I want to know how many calories I can consume, so that I can achieve my weight goals
+
+| Tasks | |
+|-|-|
+| Active | |
+| Completed |<ul><li>Create a UserData page in which user can feed their data (weight, height, age, goal weight, gender)</li><li>Create radio buttons for measure preference ("English/Imperial" and "Metric")</li><li>Implement the flow functions for radio buttons</li><li> Implement flow function to calculate the total calories</li><li> Implement flow function to navigate to next page to display the result by passing a page paramter|
 | Backlog |Create a UserData document in the firebase database and store the data of the user |
 
 
-4. As a CalorieCalculatorUser, I want to calculate my BMR, based on the activity level
+5. As a GoalTracker, I want to set the weekly goals, so that I can track and record them
 
 | Tasks | |
 |-|-|
-| Active | <ul><li>Create a Activity level page with different activity level button (Sedentary, Lightly active, Moderate active, Very active)</li><li> Implement flow function to set the particlar activity (One flow function for one activity)</li><li> Highlight or toggle the activity using some style and formula for the button|
-| Completed | |
-| Backlog | Implement flow functions and navigate to next page based on selection of activity |
+| Active | |
+| Completed |<ul><li>Create  Weekly goal pages (Weekly lose and weekly gain) with different goal button (eg. Lose 0.5 lb/ 0.25 kg, Gain 0.5 lb/ 0.25 kg) respectively</li><li> Implement flow function to set the particular goal (One flow function for one goal)</li><li> Highlight or toggle the goal using some style and formula for the button</li><li> Implement flow functions and navigate to next page to display the result of Total calories using the page parameter and selection of weekly goal |
+| Backlog |Create a goal document in the firebase database and store the goal of the user |
+
+6. As a NewUser, I want to create an account, so that I can sign up and see the Total calories required based on my goal
+
+| Tasks | |
+|-|-|
+| Active |<ul><li>Create record of the user data and save it back in database</li><li>|
+| Completed |<ul><li>Create Sign up page that accepts name, email and password</li><li> Implement Firebase Authentication in AppGyver</li><li> Implement Firebase Authentication in Firebase|
+| Backlog | |
