@@ -46,6 +46,6 @@
 
 | Tasks | |
 |-|-|
-| Active |<ul><li>Create record of the user data and save it back in database</li><li>|
-| Completed |<ul><li>Create Sign up page that accepts name, email and password</li><li> Implement Firebase Authentication in AppGyver</li><li> Implement Firebase Authentication in Firebase|
+| Active |<ul><li>Create record of the user data and save it back in database</li><li>Implement flow function and navigate to the next page|
+| Completed |<ul><li>Create Sign up page that accepts name, email and password|
 | Backlog | |
