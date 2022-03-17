@@ -47,5 +47,5 @@
 | Tasks | |
 |-|-|
 | Active |<ul><li>Create record of the user data and save it back in database</li><li>Implement flow function and navigate to the next page|
-| Completed |<ul><li>Create Sign up page that accepts name, email and password|
+| Completed |<ul><li>Create Sign up page that accepts name, email and password</li>/<li>Implement flow functions|
 | Backlog | |
