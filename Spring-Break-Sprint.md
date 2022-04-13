@@ -5,7 +5,7 @@ As a CalorieTracker, I want to search the food item, so that I can add them to m
 | Tasks | |
 |-|-|
 | Active ||
-| Completed |<ul><li>Add the REST APT data resource in AppGyver</li><li>Implement the GET COLLECTION method for the data resource</li><li>Add the relative path, response key path and the query parameters for the GET method</li><li>Run the test and set the schema</li><li>Create a data variable from data resource with type collection of records</li><li>Create a add food item page, which has a search bar and search button to find the food</li><li> Implement the flow functions for search button|
+| Completed |<ul><li>Add the REST APT data resource in AppGyver</li><li>Implement the GET COLLECTION method for the data resource</li><li>Add the relative path, response key path and the query parameters for the GET method</li><li>Run the test and set the schema</li><li>Create a data variable from data resource with type collection of records</li><li>Create a add food item page, which has a search bar and search button to find the food</li><li> Implement the flow functions for search button</li><li>Get the list of food based on search|
 | Backlog | <ul><li>How to get the list of foods based on search|
 
 As a CalorieTracker, I want to get the breakdown of my macronutrients, so that I can accordingly consume the needed nutrients in my diet.
