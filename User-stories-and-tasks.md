@@ -12,7 +12,7 @@
 | Tasks | |
 |-|-|
 | Active | |
-| Completed |<ul><li>Create a Goal page with different goal button (weight loss, maintain weight, weight gain)</li><li> Implement flow function to set the particular goal (One flow function for one goal)</li><li> Highlight or toggle the goal using some style and formula for the button</li><li> Implement flow functions and navigate to next page based on the selection of goal</li><li>Create a goal document in the firebase database and store the goal of the user |
+| Completed |<ul><li>Create a Goal page with different goal button (weight loss, maintain weight, weight gain)</li><li> Implement flow function to set the particular goal (One flow function for one goal)</li><li> Highlight or toggle the goal using some style and formula for the button</li><li> Implement flow functions and navigate to next page based on the selection of goal</li><li>Create a Goal document in the firebase database</li><li>Create a data resource "Goal" with the similar schema as in firebase</li><li> Using this Store the goal of the user |
 | Backlog ||
 
 
