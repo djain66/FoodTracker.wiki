@@ -12,7 +12,7 @@
 | Tasks | |
 |-|-|
 | Active | |
-| Completed |<ul><li>Create a Goal page with different goal button (weight loss, maintain weight, weight gain)</li><li> Implement flow function to set the particular goal (One flow function for one goal)</li><li> Highlight or toggle the goal using some style and formula for the button</li><li> Implement flow functions and navigate to next page based on the selection of goal</li><li>Create a Goal document in the firebase database</li><li>Create a data resource "Goal" with the similar schema as in firebase</li><li> Using this Store the goal of the user |
+| Completed |<ul><li>Create a Goal page with different goal button (weight loss, maintain weight, weight gain)</li><li> Implement flow function to set the particular goal (One flow function for one goal)</li><li> Highlight or toggle the goal using some style and formula for the button</li><li> Implement flow functions and navigate to next page</li><li>Create a Goal document in the firebase database</li><li>Create a data resource "Goal" with the similar schema as in firebase</li><li> Using this Store the goal of the user |
 | Backlog ||
 
 
@@ -39,7 +39,7 @@
 | Tasks | |
 |-|-|
 | Active | |
-| Completed |<ul><li>Create  Weekly goal pages (Weekly lose and weekly gain) with different goal button (eg. Lose 0.5 lb/ 0.25 kg, Gain 0.5 lb/ 0.25 kg) respectively</li><li> Implement flow function to set the particular goal (One flow function for one goal)</li><li> Highlight or toggle the goal using some style and formula for the button</li><li> Implement flow functions and navigate to next page to display the result of Total calories using the page parameter and selection of weekly goal |
+| Completed |<ul><li>Create  Weekly goal pages (Weekly lose and weekly gain) with different goal button (eg. Lose 0.5 lb/ 0.25 kg, Gain 0.5 lb/ 0.25 kg) respectively</li><li> Implement flow function to set the particular goal (One flow function for one goal)</li><li> Highlight or toggle the goal using some style and formula for the button</li><li> Implement flow functions and navigate to next page to display the result of Total calories using the page parameter and selection of weekly goal</li><li>Create a WeekGoal document in the firebase database</li><li>Create a data resource "WeekGoal" with the similar schema as in firebase</li><li> Using this Store the  weekly goal of the user |
 | Backlog | |
 
 6. As a NewUser, I want to create an account, so that I can sign up and see the Total calories required based on my goal
