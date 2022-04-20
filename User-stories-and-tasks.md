@@ -21,7 +21,7 @@
 | Tasks | |
 |-|-|
 | Active |  |
-| Completed |<ul><li>Create a Activity level page with different activity level button (Sedentary, Lightly active, Moderate active, Very active)</li><li> Implement flow function to set the particlar activity (One flow function for one activity)</li><li> Highlight or toggle the activity using some style and formula for the button</li><li>Implement flow functions and navigate to next page</li><li>Create a Activity document in the firebase database</li><li>Create a data resource "Activity" with the similar schema as in firebase database</li><li> Using this store the data of the user on the signup page| |
+| Completed |<ul><li>Create a Activity level page with different activity level button (Sedentary, Lightly active, Moderate active, Very active)</li><li> Implement flow function to set the particlar activity (One flow function for one activity)</li><li> Highlight or toggle the activity using some style and formula for the button</li><li>Implement flow functions and navigate to next page</li><li>Create a Activity document in the firebase database</li><li>Create a data resource "Activity" with the similar schema as in firebase database</li><li> Using this store the data of the user| |
 | Backlog | |
 
 
