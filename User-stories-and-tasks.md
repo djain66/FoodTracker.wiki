@@ -46,6 +46,6 @@
 
 | Tasks | |
 |-|-|
-| Active |<ul><li>Create record of the user data and save it back in database</li><li>Implement flow function and navigate to the next page|
-| Completed |<ul><li>Create Sign up page that accepts email and password</li><li>Button to New user can be added</li><li>Implement flow functions to create new account</li><li>Create the data variables corresponding to the data resources to create the record</li><li>Implement the flow functions to create record of all the documents in the database</li><li>Implement the different flow functions and logic to get the desired output based on user selection</li><li>Implement the formulas to calculate the total calories required for the user based on goal, user data, weekly goal</li><li>Implement flow functions and navigate to the home page to see the total calories|
+| Active ||
+| Completed |<ul><li>Create Sign up page that accepts email and password</li><li>Button to New user can be added</li><li>Implement flow functions to create new account</li><li>Create the data variables corresponding to the data resources to create the record<li><li>Create record of the user data and save it back in database<</li><li>Implement the flow functions to create record of all the documents in the database</li><li>Implement the different flow functions and logic to get the desired output based on user selection</li><li>Implement the formulas to calculate the total calories required for the user based on goal, user data, weekly goal</li><li>Implement flow functions and navigate to the home page to see the total calories|
 | Backlog | |
