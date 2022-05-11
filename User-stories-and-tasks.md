@@ -3,8 +3,8 @@
 | Tasks | |
 |-|-|
 | Active ||
-| Completed |<ul><li>Create Sign in page that accepts email and password</li><li> Implement Firebase Authentication in AppGyver</li><li> Implement Firebase Authentication in Firebase|
-| Backlog | To get the record of calories |
+| Completed |<ul><li>Create Sign in page that accepts email and password</li><li> Implement Firebase Authentication in AppGyver</li><li> Implement Firebase Authentication in Firebase</li><li>To get the record of calories|
+| Backlog | |
 
 
 2. As a GoalTracker, I want to set the goals for my body, so that I can track and achieve them
