@@ -12,15 +12,15 @@ As a CalorieTracker, I want to get the breakdown of my macronutrients, so that I
 | Tasks | |
 |-|-|
 | Active ||
-| Completed |
-| Backlog | <ul><li>Create a add food item page, which has a search button to find the food</li><li> Implement the flow functions for search button </li><li> Add the REST APT data resource in AppGyver|
+| Completed|<ul><li>Create a add food item page, which has a search button to find the food</li><li> Implement the flow functions for search button </li><li> Add the REST API data resource in AppGyver |
+| Backlog | |
 
 As a CalorieTracker, I want to get the breakdown of my nutrients, so that I can accordingly consume the needed nutrients in my diet.
 | Tasks | |
 |-|-|
 | Active ||
-| Completed |
-| Backlog | <ul><li>Create a add food item page, which has a search button to find the food</li><li> Implement the flow functions for search button </li><li> Add the REST APT data resource in AppGyver|
+| Completed|<ul><li>Create a add food item page, which has a search button to find the food</li><li> Implement the flow functions for search button </li><li> Add the REST API data resource in AppGyver |
+| Backlog | |
 
 
 As a CalorieTracker, I want to scan the barcode of the food item, so that I can add and know the number of calories it has   |
