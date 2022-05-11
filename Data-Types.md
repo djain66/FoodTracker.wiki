@@ -1,26 +1,40 @@
 ## UserProfile
-* ID: 
-* UserID:
-* Age: int
-* Gender: string
-* UserWeight: number (float)
-<br>measureUnit: ID: int, abbreviation: string, name: string
- * UserHeight: number (float)
-<br>measureUnit: ID: int, abbreviation: string, name: string
+* UserID:string
+* Age: number
+* Sex: string
+* Height: number
+* HeightPart: number
+* MeasureUnit:string
 
 ## UserWeight
-* ID: int
-* UserID:
-* currentWeight: number (float)
-<br>measureUnit: ID: int, abbreviation: string, name: string
- * goalWeight: number (float)
-<br>measureUnit: ID: int, abbreviation: string, name: string
+* UserID: string
+* CurrentWeight: number
+* GoalWeight: number
+* MeasureUnit: string
+* WeightDiff: number
 
-## FoodCalorieTracker
-* foodName: string
-* foodID:
-* foodAmount: number
-* foodNutrientsName: string
-* foodPortion:
-* foodComponent:
+## Goal
+* UserID: string
+* GoalName: string
+* startDate: timestamp
+* endDate: timestamp
+
+## Activity
+* UserID: string
+* Type: string
+
+## WeekGoal
+* UserID: string
+* Type: string
+
+## Calories
+* UserID: string
+* BMR: string
+
+## Food
+* FoodName: string
+* FoodID: number
+* FoodQuantity: number
+* FoodCalorie: number
+
 
