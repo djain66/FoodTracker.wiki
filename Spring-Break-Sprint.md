@@ -27,6 +27,6 @@ As a CalorieTracker, I want to scan the barcode of the food item, so that I can 
 | Tasks | |
 |-|-|
 | Active ||
-| Completed |<ul><li>Create a add food item page, which has a scan button to search for the food</li><li> Implement the flow functions for scan button</li><li>Add the text tab, and bind the data name and calories to them</li><li> Add the REST APT data resource in AppGyver</li><li>Implement the GET RECORD method</li><li>Create a data variable from the data resource with type single record</li><li> |
+| Completed |<ul><li>Create a add food item page, which has a scan button to search for the food</li><li> Implement the flow functions for scan button</li><li>Add the text tab, and bind the data name and calories to them</li><li> Add the REST API (OpenFoodFacts) data resource in AppGyver</li><li>Implement the GET RECORD method</li><li>Create a data variable from the data resource with type single record</li><li> |
 | Backlog | |
 
